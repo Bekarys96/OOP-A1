@@ -15,6 +15,6 @@ public class Student {
             throw new IllegalArgumentException("Bag must have 1-100 l");
         }
         this.bagSize = size;
-}
+    }
 }
 

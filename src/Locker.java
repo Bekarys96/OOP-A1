@@ -13,6 +13,7 @@ public class Locker {
         this.size = size;
         this.owner = null;
     }
+
     public int getNumber() {
         return number;
     }
@@ -22,6 +23,7 @@ public class Locker {
     public Student getOwner() {
         return owner;
     }
+
     public boolean isFree() {
         return owner == null;
     }
